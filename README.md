@@ -89,13 +89,28 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Chroniclingamerica Agentic Access](https://apis.io/agentic-access/chroniclingamerica/chroniclingamerica-agentic-access/)
+- [Chronicling America Agentic Access](https://apis.io/agentic-access/chroniclingamerica/chroniclingamerica-agentic-access/)
 
-#### JSON-LD (1)
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [BatchDetail](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-batch-detail/)
+- [BatchesListResponse](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-batches-list-response/)
+- [IssueDetail](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-issue-detail/)
+- [IssuesListResponse](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-issues-list-response/)
+- [PageDetail](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-page-detail/)
+- [SearchPagesResponse](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-search-pages-response/)
+- [SearchTitlesResponse](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-search-titles-response/)
+- [TitleDetail](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-title-detail/)
+- [TitlesListResponse](https://apis.io/schemas/chroniclingamerica/chroniclingamerica-titles-list-response/)
+
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Chroniclingamerica Context](https://apis.io/jsonld/chroniclingamerica/chroniclingamerica/)
+- [Chroniclingamerica Context](https://apis.io/jsonld/chroniclingamerica/chroniclingamerica-context/)
 
 #### Collections (6)
 
@@ -108,30 +123,43 @@ Postman and Open Collection request collections.
 - [Chronicling America Batches Search API](https://apis.io/collections/chroniclingamerica/open-chroniclingamerica-search-api/)
 - [Chronicling America Batches Titles API](https://apis.io/collections/chroniclingamerica/open-chroniclingamerica-titles-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Chronicling America Search Api Certification Overlay](https://apis.io/overlays/chroniclingamerica/chroniclingamerica-search-api-certification-overlay/)
+- [Chronicling America Titles Api Certification Overlay](https://apis.io/overlays/chroniclingamerica/chroniclingamerica-titles-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chronicling America API Rules](https://apis.io/rules/chroniclingamerica/chroniclingamerica-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Chroniclingamerica Domain Security](https://apis.io/security/chroniclingamerica/chroniclingamerica-domain-security/)
-- [Chroniclingamerica Vulnerability Disclosure](https://apis.io/security/chroniclingamerica/chroniclingamerica-vulnerability-disclosure/)
+- [Chronicling America Domain Security](https://apis.io/security/chroniclingamerica/chroniclingamerica-domain-security/)
+- [Chronicling America Vulnerability Disclosure](https://apis.io/security/chroniclingamerica/chroniclingamerica-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Chroniclingamerica Plans Pricing](https://apis.io/plans/chroniclingamerica/chroniclingamerica-plans-pricing/)
+- [Chronicling America Plans Pricing](https://apis.io/plans/chroniclingamerica/chroniclingamerica-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Chroniclingamerica Rate Limits](https://apis.io/rate-limits/chroniclingamerica/chroniclingamerica-rate-limits/)
+- [Chronicling America Rate Limits](https://apis.io/rate-limits/chroniclingamerica/chroniclingamerica-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Chroniclingamerica Finops](https://apis.io/finops/chroniclingamerica/chroniclingamerica-finops/)
+- [Chronicling America Finops](https://apis.io/finops/chroniclingamerica/chroniclingamerica-finops/)
 
 ## Where to find this API
 
@@ -139,23 +167,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://chroniclingamerica.loc.gov)
 - [Documentation](https://chroniclingamerica.loc.gov/about/api/)
+- [Security](https://www.loc.gov/legal/vulnerability-disclosure-program/)
 - [Terms of service](https://www.loc.gov/legal/)
 - [Privacy policy](https://www.loc.gov/legal/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 29.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 51.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 55.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 26.3 |
+| Access clarity | 34.0 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 27.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,6 +207,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Government & Public Sector
 
